@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module type="JAVA_MODULE" version="4">
+  <component name="NewModuleRootManager">
+    <output url="file://$MODULE_DIR$/web/WEB-INF/classes" />
+    <output-test url="file://$MODULE_DIR$/out/test/CloudDeskOS" />
+    <exclude-output />
+    <content url="file://$MODULE_DIR$">
+      <sourceFolder url="file://$MODULE_DIR$/src" isTestSource="false" />
+      <excludeFolder url="file://$MODULE_DIR$/out" />
+      <excludeFolder url="file://$MODULE_DIR$/uploads" />
+    </content>
+    <orderEntry type="inheritedJdk" />
+    <orderEntry type="sourceFolder" forTests="false" />
+    <orderEntry type="module-library">
+      <library name="Servlet API">
+        <CLASSES>
+          <root url="jar://$MODULE_DIR$/../../apache-tomcat-9.0.118-windows-x64/lib/servlet-api.jar!/" />
+        </CLASSES>
+        <JAVADOC />
+        <SOURCES />
+      </library>
+    </orderEntry>
+    <orderEntry type="library" name="mysql-connector-java-8.0.16" level="project" />
+    <orderEntry type="module-library" exported="">
+      <library name="web-lib-sshd">
+        <CLASSES>
+          <root url="jar://$MODULE_DIR$/web/WEB-INF/lib/sshd-core-2.12.1.jar!/" />
+          <root url="jar://$MODULE_DIR$/web/WEB-INF/lib/sshd-common-2.12.1.jar!/" />
+          <root url="jar://$MODULE_DIR$/web/WEB-INF/lib/slf4j-api-1.7.36.jar!/" />
+          <root url="jar://$MODULE_DIR$/web/WEB-INF/lib/slf4j-simple-1.7.36.jar!/" />
+        </CLASSES>
+        <JAVADOC />
+        <SOURCES />
+      </library>
+    </orderEntry>
+  </component>
+  <component name="WebModule">
+    <descriptor file="WEB-INF/web.xml" />
+  </component>
+</module>
